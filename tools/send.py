@@ -16,7 +16,14 @@ for p in sorted(glob.glob('outbox/*.json.enc')):
     for a in m.get('attachments',[]):
         f='outbox/'+a['file']; t=(mimetypes.guess_type(a['filename'])[0] or 'application/octet-stream').split('/')
         msg.add_attachment(dec(f),maintype=t[0],subtype=t[1],filename=a['filename']); done.append(f)
-    with smtplib.SMTP(host,587,timeout=60) as s:
-        s.starttls(context=ssl.create_default_context()); s.login(user,os.environ['SMTP_PASS']); s.send_message(msg)
+    import time
+    for attempt in range(5):
+        try:
+            with smtplib.SMTP(host,587,timeout=60) as s:
+                s.starttls(context=ssl.create_default_context()); s.login(user,os.environ['SMTP_PASS']); s.send_message(msg)
+            break
+        except (smtplib.SMTPResponseException) as e:
+            if 400 <= e.smtp_code < 500 and attempt < 4: print('temporary refusal, retrying', e.smtp_code); time.sleep(30)
+            else: raise
     for f in done: os.remove(f)
     print('sent',p)
