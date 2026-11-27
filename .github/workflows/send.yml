@@ -19,6 +19,8 @@ jobs:
           DIGEST_KEY: ${{ secrets.DIGEST_KEY }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
       - name: Clear the outbox
         if: always()
         run: |
