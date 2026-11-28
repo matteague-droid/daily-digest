@@ -1,0 +1,43 @@
+name: Collect and send digests
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: send
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect parcels from iCloud
+        id: c
+        run: python3 tools/collect.py
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+      - name: Publish pages
+        if: steps.c.outputs.parcels != '0'
+        run: |
+          git config user.name "digest-bot"
+          git config user.email "digest-bot@users.noreply.github.com"
+          git add -A m l b outbox
+          git diff --cached --quiet || (git commit -m "Publish collected issues" && git push)
+          sleep 90
+      - name: Send waiting messages
+        if: steps.c.outputs.parcels != '0'
+        run: python3 tools/send.py
+        env:
+          DIGEST_KEY: ${{ secrets.DIGEST_KEY }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+      - name: Clear the outbox
+        if: always() && steps.c.outputs.parcels != '0'
+        run: |
+          git add -A outbox
+          git diff --cached --quiet || (git commit -m "Sent" && git push)

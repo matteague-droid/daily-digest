@@ -1,0 +1,26 @@
+# Matt approved (28 Nov 2026): collects digest parcels emailed to his iCloud (subject "digest-outbox",
+# from matt@teague.design only), publishes the locked page and queues the encrypted email for send.py,
+# then deletes that parcel. No other message is read or touched.
+import imaplib, email, os, re
+user=os.environ['SMTP_USER']; pw=os.environ['SMTP_PASS']
+M=imaplib.IMAP4_SSL('imap.mail.me.com',993); M.login(user,pw)
+got=0
+for box in ['INBOX','Junk']:
+    if M.select(box)[0]!='OK': continue
+    typ,data=M.search(None,'FROM','"matt@teague.design"','SUBJECT','"digest-outbox"')
+    for num in (data[0].split() if data and data[0] else []):
+        typ,d=M.fetch(num,'(RFC822)'); msg=email.message_from_bytes(d[0][1])
+        if 'digest-outbox' not in (msg.get('Subject') or ''): continue
+        for part in msg.walk():
+            fn=part.get_filename()
+            if not fn: continue
+            body=part.get_payload(decode=True)
+            m=re.fullmatch(r'([mlb])-(\d{4}-\d{2}-\d{2})\.html',fn)
+            if m:
+                os.makedirs(m.group(1),exist_ok=True); open(f'{m.group(1)}/{m.group(2)}.html','wb').write(body)
+            elif re.fullmatch(r'[\w.-]+\.enc',fn):
+                os.makedirs('outbox',exist_ok=True); open('outbox/'+fn,'wb').write(body)
+        M.store(num,'+FLAGS','\\Deleted'); got+=1
+    M.expunge()
+M.logout(); print('parcels',got)
+with open(os.environ.get('GITHUB_OUTPUT','/dev/null'),'a') as f: f.write(f'parcels={got}\n')
