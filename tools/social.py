@@ -78,7 +78,13 @@ def save(q, why):
     raise SystemExit(f'Could not save progress, so nothing more will be posted: {err}')
 
 def main():
-    if sys.argv[1:] == ['check']: print(f'Key works. Connected to {ACCOUNT} (id {account()}). Nothing was posted.'); return
+    if sys.argv[1:] == ['check']:
+        print(f'Key works. Connected to {ACCOUNT} (id {account()}). Nothing was posted.')
+        try:        # when the key stops working, and whether it may post. The key itself is never shown.
+            d = api('GET', 'debug_token', input_token=TOKEN)['data']; day = lambda s: datetime.fromtimestamp(s, timezone.utc).strftime('%d %b %Y %H:%M UTC') if s else 'never'
+            print(f"Key type: {d.get('type')}. Expires: {day(d.get('expires_at'))}. Access to data ends: {day(d.get('data_access_expires_at'))}. Can post: {'yes' if 'instagram_content_publish' in d.get('scopes', []) else 'NO'}.")
+        except (RuntimeError, KeyError) as e: print('Could not read when the key expires:', e)
+        return
     q = json.load(open(Q, encoding='utf-8')); now = datetime.now(timezone.utc); bad = []
     for it in q['items']:
         if it['status'] == 'posting': it['status'] = 'check by hand'; it['note'] = 'Stopped part way. Look on Instagram before trying again.'; save(q, f"Social: check {it['id']}"); bad.append(it['id'])
