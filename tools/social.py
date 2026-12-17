@@ -84,6 +84,11 @@ def main():
             d = api('GET', 'debug_token', input_token=TOKEN)['data']; day = lambda s: datetime.fromtimestamp(s, timezone.utc).strftime('%d %b %Y %H:%M UTC') if s else 'never'
             print(f"Key type: {d.get('type')}. Expires: {day(d.get('expires_at'))}. Access to data ends: {day(d.get('data_access_expires_at'))}. Can post: {'yes' if 'instagram_content_publish' in d.get('scopes', []) else 'NO'}.")
         except (RuntimeError, KeyError) as e: print('Could not read when the key expires:', e)
+        try:        # what is on the account now, to settle any "check by hand" item
+            u = account()
+            for s in api('GET', f'{u}/stories', fields='id,timestamp').get('data', []): print('Live story:', s['id'], s.get('timestamp'))
+            for m in api('GET', f'{u}/media', fields='id,permalink,timestamp', limit=3).get('data', []): print('Recent post:', m['id'], m.get('timestamp'), m.get('permalink'))
+        except RuntimeError as e: print('Could not list what is live:', e)
         return
     q = json.load(open(Q, encoding='utf-8')); now = datetime.now(timezone.utc); bad = []
     for it in q['items']:

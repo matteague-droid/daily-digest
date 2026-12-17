@@ -25,24 +25,26 @@
   {
    "id": "33-story-3",
    "name": "The room winter lives in",
-   "status": "posting",
+   "status": "stopped",
    "at": "2026-12-17T21:19:46+00:00",
    "kind": "story",
    "files": [
     "social/media/33/story-3.mp4"
    ],
-   "caption": ""
+   "caption": "",
+   "note": "Stopped 17 Dec: logo for light backgrounds being corrected."
   },
   {
    "id": "33-story-4",
    "name": "Monte Amiata",
-   "status": "approved",
+   "status": "stopped",
    "at": "2026-12-17T21:19:47+00:00",
    "kind": "story",
    "files": [
     "social/media/33/story-4.mp4"
    ],
-   "caption": ""
+   "caption": "",
+   "note": "Stopped 17 Dec: logo for light backgrounds being corrected."
   },
   {
    "id": "33-story-5",
