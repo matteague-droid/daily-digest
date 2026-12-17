@@ -25,26 +25,24 @@
   {
    "id": "33-story-3",
    "name": "The room winter lives in",
-   "status": "stopped",
-   "at": "2026-12-17T21:19:46+00:00",
+   "status": "approved",
+   "at": "2026-12-17T21:25:46+00:00",
    "kind": "story",
    "files": [
-    "social/media/33/story-3.mp4"
+    "social/media/33/story-3b.mp4"
    ],
-   "caption": "",
-   "note": "Stopped 17 Dec: logo for light backgrounds being corrected."
+   "caption": ""
   },
   {
    "id": "33-story-4",
    "name": "Monte Amiata",
-   "status": "stopped",
-   "at": "2026-12-17T21:19:47+00:00",
+   "status": "approved",
+   "at": "2026-12-17T21:25:47+00:00",
    "kind": "story",
    "files": [
-    "social/media/33/story-4.mp4"
+    "social/media/33/story-4b.mp4"
    ],
-   "caption": "",
-   "note": "Stopped 17 Dec: logo for light backgrounds being corrected."
+   "caption": ""
   },
   {
    "id": "33-story-5",
@@ -104,7 +102,7 @@
    "files": [
     "social/media/33/post-3-1.jpg",
     "social/media/33/post-3-2.jpg",
-    "social/media/33/post-3-3.jpg",
+    "social/media/33/post-3-3b.jpg",
     "social/media/33/post-3-4.jpg"
    ],
    "caption": "Ask almost anyone in Italy and they'll tell you Santa Lucia, 13 December, is the shortest day there is. It hasn't been for more than four hundred years. Tomorrow is.\n\nBut the evenings have already turned, and in Naples they say the day grows by a hen's step. Small, but a step."
