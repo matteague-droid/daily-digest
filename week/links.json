@@ -1,0 +1,57 @@
+{
+ "issue": 33,
+ "main": [
+  {
+   "url": "https://www.asha.global/stay",
+   "title": "Stay at ASHA",
+   "note": "Rooms and cottages, open all year"
+  },
+  {
+   "url": "https://www.asha.global/events",
+   "title": "What’s on",
+   "note": "Retreats, trainings and events"
+  },
+  {
+   "url": "https://www.asha.global/breathcamp",
+   "title": "BreathCamp 2027",
+   "note": "6 to 12 June, 11 to 17 July"
+  },
+  {
+   "url": "https://www.asha.global/intuition-retreat",
+   "title": "Intuition Retreat",
+   "note": "Amy Rachelle, 29 Aug to 4 Sep 2027"
+  },
+  {
+   "url": "https://www.asha.global/book-your-retreat",
+   "title": "Host your retreat",
+   "note": "Sixteen rooms, three practice spaces"
+  },
+  {
+   "url": "https://www.asha.global/the-place",
+   "title": "The place",
+   "note": "The land, the farm and the village"
+  }
+ ],
+ "week": [
+  {
+   "title": "Read the Heartbeat, issue 33",
+   "note": "The shortest day there ever was",
+   "url": "https://asha.global/so/daQ9gckgB"
+  },
+  {
+   "title": "Winter Residency in Tuscany",
+   "note": "How to plan a month or more on the hill",
+   "url": "https://www.asha.global/post/winter-residency-tuscany"
+  },
+  {
+   "title": "Monte Amiata in winter",
+   "note": "Snow, hot springs and the old fires",
+   "url": "https://www.asha.global/post/monte-amiata-in-winter"
+  },
+  {
+   "title": "Conscious loving",
+   "note": "What co-commitment looks like in real life",
+   "url": "https://www.asha.global/post/conscious-loving-co-commitment"
+  }
+ ]
+}
