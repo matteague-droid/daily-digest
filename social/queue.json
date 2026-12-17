@@ -25,13 +25,15 @@
   {
    "id": "33-story-3",
    "name": "The room winter lives in",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-17T21:25:46+00:00",
    "kind": "story",
    "files": [
     "social/media/33/story-3b.mp4"
    ],
-   "caption": ""
+   "caption": "",
+   "posted_id": "18006111206812120",
+   "posted_at": "2026-12-17T21:27:42+00:00"
   },
   {
    "id": "33-story-4",
