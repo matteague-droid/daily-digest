@@ -1,0 +1,32 @@
+name: ASHA Instagram
+on:
+  schedule:
+    - cron: '3-59/10 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'check tests the key and posts nothing. run posts approved items that are due.'
+        type: choice
+        options: [check, run]
+        default: check
+permissions:
+  contents: write
+concurrency:
+  group: social
+  cancel-in-progress: false
+jobs:
+  instagram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post what is due
+        run: |
+          git config user.name "asha-social"
+          git config user.email "digest-bot@users.noreply.github.com"
+          if [ "$MODE" = "check" ]; then python3 tools/social.py check; exit; fi
+          python3 -c "import json,sys;sys.exit(0 if any(i['status'] in('approved','posting') for i in json.load(open('social/queue.json'))['items']) else 3)" || { echo "Queue is empty."; exit 0; }
+          python3 tools/social.py run
+        env:
+          MODE: ${{ inputs.mode || 'run' }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
