@@ -91,13 +91,15 @@
   {
    "id": "33-post-2",
    "name": "Amy",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-18T17:01:00+00:00",
    "kind": "post",
    "files": [
     "social/media/33/post-2.jpg"
    ],
-   "caption": "\"I spent a good part of my life attempting to give so much from an empty cup.\"\n\nAmy teaches this early in every camp on this land: your own development first, and then, from a full cup, you are in a position to give.\n\nWhere are you giving from at the moment?"
+   "caption": "\"I spent a good part of my life attempting to give so much from an empty cup.\"\n\nAmy teaches this early in every camp on this land: your own development first, and then, from a full cup, you are in a position to give.\n\nWhere are you giving from at the moment?",
+   "posted_id": "18139769971736049",
+   "posted_at": "2026-12-18T17:30:58+00:00"
   },
   {
    "id": "33-post-3",
