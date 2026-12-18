@@ -51,13 +51,15 @@
   {
    "id": "33-story-5",
    "name": "Amy empty cup",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-18T17:00:00+00:00",
    "kind": "story",
    "files": [
     "social/media/33/story-5.mp4"
    ],
-   "caption": ""
+   "caption": "",
+   "posted_id": "17946685470393630",
+   "posted_at": "2026-12-18T17:30:46+00:00"
   },
   {
    "id": "33-story-6",
