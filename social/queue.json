@@ -110,6 +110,217 @@
     "social/media/33/post-3-4.jpg"
    ],
    "caption": "Ask almost anyone in Italy and they'll tell you Santa Lucia, 13 December, is the shortest day there is. It hasn't been for more than four hundred years. Tomorrow is.\n\nBut the evenings have already turned, and in Naples they say the day grows by a hen's step. Small, but a step."
+  },
+  {
+   "id": "34-story-1",
+   "name": "Fully formed",
+   "status": "approved",
+   "at": "2026-12-21T11:30:00+00:00",
+   "kind": "story",
+   "files": [
+    "social/media/34/story-1.mp4"
+   ],
+   "caption": ""
+  },
+  {
+   "id": "34-story-2",
+   "name": "The sun stands still",
+   "status": "approved",
+   "at": "2026-12-22T17:00:00+00:00",
+   "kind": "story",
+   "files": [
+    "social/media/34/story-2.mp4"
+   ],
+   "caption": ""
+  },
+  {
+   "id": "34-story-3",
+   "name": "That pause",
+   "status": "approved",
+   "at": "2026-12-22T17:01:00+00:00",
+   "kind": "story",
+   "files": [
+    "social/media/34/story-3.mp4"
+   ],
+   "caption": ""
+  },
+  {
+   "id": "34-story-4",
+   "name": "Three numbers",
+   "status": "approved",
+   "at": "2026-12-23T11:30:00+00:00",
+   "kind": "story",
+   "files": [
+    "social/media/34/story-4.mp4"
+   ],
+   "caption": ""
+  },
+  {
+   "id": "34-story-5",
+   "name": "A table with no room left",
+   "status": "approved",
+   "at": "2026-12-24T17:00:00+00:00",
+   "kind": "story",
+   "files": [
+    "social/media/34/story-5.mp4"
+   ],
+   "caption": ""
+  },
+  {
+   "id": "34-story-6",
+   "name": "La Befana",
+   "status": "approved",
+   "at": "2026-12-24T17:01:00+00:00",
+   "kind": "story",
+   "files": [
+    "social/media/34/story-6.mp4"
+   ],
+   "caption": ""
+  },
+  {
+   "id": "34-story-7",
+   "name": "Abbiocco",
+   "status": "approved",
+   "at": "2026-12-25T14:00:00+00:00",
+   "kind": "story",
+   "files": [
+    "social/media/34/story-7.mp4"
+   ],
+   "caption": ""
+  },
+  {
+   "id": "34-story-8",
+   "name": "One breath",
+   "status": "approved",
+   "at": "2026-12-26T17:00:00+00:00",
+   "kind": "story",
+   "files": [
+    "social/media/34/story-8.mp4"
+   ],
+   "caption": ""
+  },
+  {
+   "id": "34-story-9",
+   "name": "Keeping the fire going",
+   "status": "approved",
+   "at": "2026-12-26T17:01:00+00:00",
+   "kind": "story",
+   "files": [
+    "social/media/34/story-9.mp4"
+   ],
+   "caption": ""
+  },
+  {
+   "id": "34-story-10",
+   "name": "Dolce far niente",
+   "status": "approved",
+   "at": "2026-12-27T11:30:00+00:00",
+   "kind": "story",
+   "files": [
+    "social/media/34/story-10.mp4"
+   ],
+   "caption": ""
+  },
+  {
+   "id": "34-story-11",
+   "name": "A room to themselves",
+   "status": "approved",
+   "at": "2026-12-27T17:00:00+00:00",
+   "kind": "story",
+   "files": [
+    "social/media/34/story-11.mp4"
+   ],
+   "caption": ""
+  },
+  {
+   "id": "34-story-12",
+   "name": "Come and see",
+   "status": "approved",
+   "at": "2026-12-27T17:01:00+00:00",
+   "kind": "story",
+   "files": [
+    "social/media/34/story-12.mp4"
+   ],
+   "caption": ""
+  },
+  {
+   "id": "34-post-1",
+   "name": "The sun stands still",
+   "status": "approved",
+   "at": "2026-12-21T17:00:00+00:00",
+   "kind": "post",
+   "files": [
+    "social/media/34/post-1-1.jpg",
+    "social/media/34/post-1-2.jpg",
+    "social/media/34/post-1-3.jpg"
+   ],
+   "caption": "This evening the sun reaches the lowest point of its year and, for a moment, seems to stop. That is what the word means: solstice, from the Latin sol, sun, and sistere, to stand still.\n\nFor a few days around it, sunrise and sunset barely move along the hill, as if the year were catching its breath.\n\nWhere could you pause this week?"
+  },
+  {
+   "id": "34-post-2",
+   "name": "Host a retreat",
+   "status": "approved",
+   "at": "2026-12-22T11:30:00+00:00",
+   "kind": "post",
+   "files": [
+    "social/media/34/post-2-1.jpg",
+    "social/media/34/post-2-2.jpg",
+    "social/media/34/post-2-3.jpg",
+    "social/media/34/post-2-4.jpg"
+   ],
+   "caption": "The idea for a retreat usually arrives fully formed. You can see the week in your head. What you cannot see is the logistics, and that is where the idea tends to sit for a year or two.\n\nStart with three numbers: how many are coming, how they will sleep, and when. Then tell Kathrin, and a written quote comes back, usually within two days. Link in bio."
+  },
+  {
+   "id": "34-post-3",
+   "name": "Christmas Market",
+   "status": "approved",
+   "at": "2026-12-23T17:00:00+00:00",
+   "kind": "post",
+   "files": [
+    "social/media/34/post-3-1.jpg",
+    "social/media/34/post-3-2.jpg",
+    "social/media/34/post-3-3.jpg",
+    "social/media/34/post-3-4.jpg"
+   ],
+   "caption": "On Sunday 13 December, Kathrin and Sofia's Christmas Market filled the Ark. Trays of biscuits, a bowl of oranges, a long table that disappeared under everyone's dishes, and the lights along the beams doing most of the decorating.\n\nAnd then, the sofa.\n\nThank you to everyone who cooked, came and stayed to help clear up."
+  },
+  {
+   "id": "34-post-4",
+   "name": "Dolce far niente",
+   "status": "approved",
+   "at": "2026-12-24T11:30:00+00:00",
+   "kind": "post",
+   "files": [
+    "social/media/34/post-4-1.jpg",
+    "social/media/34/post-4-2.jpg",
+    "social/media/34/post-4-3.jpg"
+   ],
+   "caption": "The Italians have a phrase for something most of us have forgotten how to do. Dolce far niente, the sweetness of doing nothing.\n\nThe old men on the bench outside the bar at eleven in the morning. The shutters closing after lunch. Doing nothing, here, is something people are allowed to be good at.\n\nWhat would ten minutes of it look like for you?"
+  },
+  {
+   "id": "34-post-5",
+   "name": "One breath",
+   "status": "approved",
+   "at": "2026-12-25T10:00:00+00:00",
+   "kind": "post",
+   "files": [
+    "social/media/34/post-5.jpg"
+   ],
+   "caption": "\"The ability to take a breath when you don't want to is your act of agency.\" Anthony Abbagnano\n\nAn old remark lands in the old place, and you feel yourself sliding into your part. Anthony's answer is one breath, taken on purpose.\n\nBefore you answer the question across the table: one breath. Then see what happens.\n\nHappy Christmas, from all of us on the hill."
+  },
+  {
+   "id": "34-post-6",
+   "name": "Nine questions",
+   "status": "approved",
+   "at": "2026-12-26T11:30:00+00:00",
+   "kind": "post",
+   "files": [
+    "social/media/34/post-6-1.jpg",
+    "social/media/34/post-6-2.jpg",
+    "social/media/34/post-6-3.jpg",
+    "social/media/34/post-6-4.jpg"
+   ],
+   "caption": "Photographs tell you about the light. They tell you nothing about whether your group can sit in one room together, or what happens to your money if you have to cancel in March.\n\nNine questions worth asking every retreat venue, including this one. Worth saving for when you start looking.\n\nThe full guide: link in bio."
   }
  ]
 }
