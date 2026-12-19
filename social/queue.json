@@ -16,13 +16,15 @@
   {
    "id": "33-story-2",
    "name": "A hens step",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-19T17:01:00+00:00",
    "kind": "story",
    "files": [
     "social/media/33/story-2.mp4"
    ],
-   "caption": ""
+   "caption": "",
+   "posted_id": "18030483512931266",
+   "posted_at": "2026-12-19T17:07:27+00:00"
   },
   {
    "id": "33-story-3",
