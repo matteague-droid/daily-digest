@@ -18,6 +18,11 @@ for box in ['INBOX','Junk']:
             m=re.fullmatch(r'([mlbj])-(\d{4}-\d{2}-\d{2})\.html',fn)
             if m:
                 os.makedirs(m.group(1),exist_ok=True); open(f'{m.group(1)}/{m.group(2)}.html','wb').write(body)
+                try:  # readlog: note that this issue was published (Matt, 20 Dec 2026)
+                    import urllib.request, urllib.parse, json, datetime
+                    d=json.dumps({'ev':'published','r':m.group(1),'i':m.group(2),'at':datetime.datetime.utcnow().isoformat()+'Z'})
+                    urllib.request.urlopen('https://docs.google.com/forms/d/e/1FAIpQLSehSYrUfZs00ScVxMLh3NGmGUBga5aIpU2v3jEb4l_lLgbuvQ/formResponse',urllib.parse.urlencode({'entry.45350057':d}).encode(),timeout=15)
+                except Exception as e: print('readlog note failed',e)
             elif re.fullmatch(r'[\w.-]+\.enc',fn):
                 os.makedirs('outbox',exist_ok=True); open('outbox/'+fn,'wb').write(body)
         M.store(num,'+FLAGS','\\Deleted'); got+=1
