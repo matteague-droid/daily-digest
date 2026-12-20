@@ -108,7 +108,7 @@
   {
    "id": "33-post-3",
    "name": "Santa Lucia",
-   "status": "approved",
+   "status": "posting",
    "at": "2026-12-20T11:30:00+00:00",
    "kind": "post",
    "files": [
