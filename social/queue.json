@@ -68,13 +68,15 @@
   {
    "id": "33-story-6",
    "name": "What time the light goes",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-20T17:00:00+00:00",
    "kind": "story",
    "files": [
     "social/media/33/story-6.mp4"
    ],
-   "caption": ""
+   "caption": "",
+   "posted_id": "17971074551984071",
+   "posted_at": "2026-12-20T17:38:22+00:00"
   },
   {
    "id": "33-post-1",
