@@ -15,7 +15,7 @@ for box in ['INBOX','Junk']:
             fn=part.get_filename()
             if not fn: continue
             body=part.get_payload(decode=True)
-            m=re.fullmatch(r'([mlb])-(\d{4}-\d{2}-\d{2})\.html',fn)
+            m=re.fullmatch(r'([mlbj])-(\d{4}-\d{2}-\d{2})\.html',fn)
             if m:
                 os.makedirs(m.group(1),exist_ok=True); open(f'{m.group(1)}/{m.group(2)}.html','wb').write(body)
             elif re.fullmatch(r'[\w.-]+\.enc',fn):
