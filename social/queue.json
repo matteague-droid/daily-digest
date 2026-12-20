@@ -108,7 +108,7 @@
   {
    "id": "33-post-3",
    "name": "Santa Lucia",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-20T11:30:00+00:00",
    "kind": "post",
    "files": [
@@ -117,7 +117,9 @@
     "social/media/33/post-3-3b.jpg",
     "social/media/33/post-3-4.jpg"
    ],
-   "caption": "Ask almost anyone in Italy and they'll tell you Santa Lucia, 13 December, is the shortest day there is. It hasn't been for more than four hundred years. Tomorrow is.\n\nBut the evenings have already turned, and in Naples they say the day grows by a hen's step. Small, but a step."
+   "caption": "Ask almost anyone in Italy and they'll tell you Santa Lucia, 13 December, is the shortest day there is. It hasn't been for more than four hundred years. Tomorrow is.\n\nBut the evenings have already turned, and in Naples they say the day grows by a hen's step. Small, but a step.",
+   "posted_id": "17950144203370170",
+   "posted_at": "2026-12-20T11:39:51+00:00"
   },
   {
    "id": "34-story-1",
