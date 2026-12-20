@@ -1,7 +1,13 @@
 # Matt approved (28 Nov 2026): collects digest parcels emailed to his iCloud (subject "digest-outbox",
 # from matt@teague.design only), publishes the locked page and queues the encrypted email for send.py,
 # then deletes that parcel. No other message is read or touched.
-import imaplib, email, os, re
+import imaplib, email, os, re, datetime, sys
+# Christmas morning (Matt, 20 Dec 2026): every digest arrives at about 7am UK time on 25 Dec 2026.
+_now=datetime.datetime.utcnow()
+if _now.date()==datetime.date(2026,12,25) and _now.hour<7:
+    print('Holding parcels until 07:00 UK on Christmas Day')
+    with open(os.environ.get('GITHUB_OUTPUT','/dev/null'),'a') as f: f.write('parcels=0\n')
+    sys.exit(0)
 user=os.environ['SMTP_USER']; pw=os.environ['SMTP_PASS']
 M=imaplib.IMAP4_SSL('imap.mail.me.com',993); M.login(user,pw)
 got=0
@@ -15,7 +21,7 @@ for box in ['INBOX','Junk']:
             fn=part.get_filename()
             if not fn: continue
             body=part.get_payload(decode=True)
-            m=re.fullmatch(r'([mlbj])-(\d{4}-\d{2}-\d{2})\.html',fn)
+            m=re.fullmatch(r'([mlbjd])-(\d{4}-\d{2}-\d{2})\.html',fn)
             if m:
                 os.makedirs(m.group(1),exist_ok=True); open(f'{m.group(1)}/{m.group(2)}.html','wb').write(body)
                 try:  # readlog: note that this issue was published (Matt, 20 Dec 2026)

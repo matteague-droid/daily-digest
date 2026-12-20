@@ -24,7 +24,7 @@ jobs:
         run: |
           git config user.name "digest-bot"
           git config user.email "digest-bot@users.noreply.github.com"
-          mkdir -p j && git add -A m l b j outbox
+          mkdir -p j d && git add -A m l b j d outbox
           git diff --cached --quiet || (git commit -m "Publish collected issues" && git push)
           sleep 90
       - name: Send waiting messages
