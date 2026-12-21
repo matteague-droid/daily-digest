@@ -260,7 +260,7 @@
   {
    "id": "34-post-1",
    "name": "The sun stands still",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-21T17:00:00+00:00",
    "kind": "post",
    "files": [
@@ -268,7 +268,9 @@
     "social/media/34/post-1-2.jpg",
     "social/media/34/post-1-3.jpg"
    ],
-   "caption": "This evening the sun reaches the lowest point of its year and, for a moment, seems to stop. That is what the word means: solstice, from the Latin sol, sun, and sistere, to stand still.\n\nFor a few days around it, sunrise and sunset barely move along the hill, as if the year were catching its breath.\n\nWhere could you pause this week?"
+   "caption": "This evening the sun reaches the lowest point of its year and, for a moment, seems to stop. That is what the word means: solstice, from the Latin sol, sun, and sistere, to stand still.\n\nFor a few days around it, sunrise and sunset barely move along the hill, as if the year were catching its breath.\n\nWhere could you pause this week?",
+   "posted_id": "18657674482013192",
+   "posted_at": "2026-12-21T17:07:52+00:00"
   },
   {
    "id": "34-post-2",
