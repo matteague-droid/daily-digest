@@ -275,7 +275,7 @@
   {
    "id": "34-post-2",
    "name": "Host a retreat",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-22T11:30:00+00:00",
    "kind": "post",
    "files": [
@@ -284,7 +284,9 @@
     "social/media/34/post-2-3.jpg",
     "social/media/34/post-2-4.jpg"
    ],
-   "caption": "The idea for a retreat usually arrives fully formed. You can see the week in your head. What you cannot see is the logistics, and that is where the idea tends to sit for a year or two.\n\nStart with three numbers: how many are coming, how they will sleep, and when. Then tell Kathrin, and a written quote comes back, usually within two days. Link in bio."
+   "caption": "The idea for a retreat usually arrives fully formed. You can see the week in your head. What you cannot see is the logistics, and that is where the idea tends to sit for a year or two.\n\nStart with three numbers: how many are coming, how they will sleep, and when. Then tell Kathrin, and a written quote comes back, usually within two days. Link in bio.",
+   "posted_id": "17965394058449930",
+   "posted_at": "2026-12-22T11:44:40+00:00"
   },
   {
    "id": "34-post-3",
