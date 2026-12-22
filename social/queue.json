@@ -152,13 +152,15 @@
   {
    "id": "34-story-3",
    "name": "That pause",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-22T17:01:00+00:00",
    "kind": "story",
    "files": [
     "social/media/34/story-3.mp4"
    ],
-   "caption": ""
+   "caption": "",
+   "posted_id": "18193318819419710",
+   "posted_at": "2026-12-22T17:41:06+00:00"
   },
   {
    "id": "34-story-4",
