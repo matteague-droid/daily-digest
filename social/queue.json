@@ -297,7 +297,7 @@
   {
    "id": "34-post-3",
    "name": "Christmas Market",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-23T17:00:00+00:00",
    "kind": "post",
    "files": [
@@ -306,7 +306,9 @@
     "social/media/34/post-3-3.jpg",
     "social/media/34/post-3-4.jpg"
    ],
-   "caption": "On Sunday 13 December, Kathrin and Sofia's Christmas Market filled the Ark. Trays of biscuits, a bowl of oranges, a long table that disappeared under everyone's dishes, and the lights along the beams doing most of the decorating.\n\nAnd then, the sofa.\n\nThank you to everyone who cooked, came and stayed to help clear up."
+   "caption": "On Sunday 13 December, Kathrin and Sofia's Christmas Market filled the Ark. Trays of biscuits, a bowl of oranges, a long table that disappeared under everyone's dishes, and the lights along the beams doing most of the decorating.\n\nAnd then, the sofa.\n\nThank you to everyone who cooked, came and stayed to help clear up.",
+   "posted_id": "18000260840843434",
+   "posted_at": "2026-12-23T17:19:05+00:00"
   },
   {
    "id": "34-post-4",
