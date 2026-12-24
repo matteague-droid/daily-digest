@@ -313,7 +313,7 @@
   {
    "id": "34-post-4",
    "name": "Dolce far niente",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-24T11:30:00+00:00",
    "kind": "post",
    "files": [
@@ -321,7 +321,9 @@
     "social/media/34/post-4-2.jpg",
     "social/media/34/post-4-3.jpg"
    ],
-   "caption": "The Italians have a phrase for something most of us have forgotten how to do. Dolce far niente, the sweetness of doing nothing.\n\nThe old men on the bench outside the bar at eleven in the morning. The shutters closing after lunch. Doing nothing, here, is something people are allowed to be good at.\n\nWhat would ten minutes of it look like for you?"
+   "caption": "The Italians have a phrase for something most of us have forgotten how to do. Dolce far niente, the sweetness of doing nothing.\n\nThe old men on the bench outside the bar at eleven in the morning. The shutters closing after lunch. Doing nothing, here, is something people are allowed to be good at.\n\nWhat would ten minutes of it look like for you?",
+   "posted_id": "18364703458220500",
+   "posted_at": "2026-12-24T11:55:17+00:00"
   },
   {
    "id": "34-post-5",
