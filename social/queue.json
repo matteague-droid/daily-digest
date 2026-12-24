@@ -191,13 +191,15 @@
   {
    "id": "34-story-6",
    "name": "La Befana",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-24T17:01:00+00:00",
    "kind": "story",
    "files": [
     "social/media/34/story-6.mp4"
    ],
-   "caption": ""
+   "caption": "",
+   "posted_id": "18198909478371761",
+   "posted_at": "2026-12-24T17:07:05+00:00"
   },
   {
    "id": "34-story-7",
