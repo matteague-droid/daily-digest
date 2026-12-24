@@ -178,13 +178,15 @@
   {
    "id": "34-story-5",
    "name": "A table with no room left",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-24T17:00:00+00:00",
    "kind": "story",
    "files": [
     "social/media/34/story-5.mp4"
    ],
-   "caption": ""
+   "caption": "",
+   "posted_id": "18392779699233614",
+   "posted_at": "2026-12-24T17:06:22+00:00"
   },
   {
    "id": "34-story-6",
