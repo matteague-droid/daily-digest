@@ -2,12 +2,10 @@
 # from matt@teague.design only), publishes the locked page and queues the encrypted email for send.py,
 # then deletes that parcel. No other message is read or touched.
 import imaplib, email, os, re, datetime, sys
-# Christmas morning (Matt, 20 Dec 2026): every digest arrives at about 7am UK time on 25 Dec 2026.
+# Christmas morning (Matt, 24 Dec 2026): Mum's (j), Dad's (d) and Bex's (b) first issues arrive at 08:00 UK on 25 Dec 2026.
+# Their parcels are left untouched in the mailbox until then; Matt's and Leticia's go as normal.
 _now=datetime.datetime.utcnow()
-if _now.date()==datetime.date(2026,12,25) and _now.hour<7:
-    print('Holding parcels until 07:00 UK on Christmas Day')
-    with open(os.environ.get('GITHUB_OUTPUT','/dev/null'),'a') as f: f.write('parcels=0\n')
-    sys.exit(0)
+HOLD=set('bjd') if (_now.date()==datetime.date(2026,12,25) and _now.hour<8) else set()
 user=os.environ['SMTP_USER']; pw=os.environ['SMTP_PASS']
 M=imaplib.IMAP4_SSL('imap.mail.me.com',993); M.login(user,pw)
 got=0
@@ -17,6 +15,9 @@ for box in ['INBOX','Junk']:
     for num in (data[0].split() if data and data[0] else []):
         typ,d=M.fetch(num,'(RFC822)'); msg=email.message_from_bytes(d[0][1])
         if 'digest-outbox' not in (msg.get('Subject') or ''): continue
+        _m=re.search(r'digest-outbox \d{4}-\d{2}-\d{2}-([a-z]+)',msg.get('Subject') or '')
+        if _m and _m.group(1)[:1] in HOLD:
+            print('Holding',msg.get('Subject'),'until 08:00 UK'); continue
         for part in msg.walk():
             fn=part.get_filename()
             if not fn: continue
