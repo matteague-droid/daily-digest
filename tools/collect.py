@@ -13,7 +13,10 @@ for box in ['INBOX','Junk']:
     if M.select(box)[0]!='OK': continue
     typ,data=M.search(None,'FROM','"matt@teague.design"','SUBJECT','"digest-outbox"')
     for num in (data[0].split() if data and data[0] else []):
-        typ,d=M.fetch(num,'(RFC822)'); msg=email.message_from_bytes(d[0][1])
+        typ,d=M.fetch(num,'(BODY.PEEK[])')
+        raw=next((x[1] for x in (d or []) if isinstance(x,tuple) and len(x)>1 and isinstance(x[1],(bytes,bytearray))),None)
+        if raw is None: print('Skipping unreadable message',num); continue
+        msg=email.message_from_bytes(raw)
         if 'digest-outbox' not in (msg.get('Subject') or ''): continue
         _m=re.search(r'digest-outbox \d{4}-\d{2}-\d{2}-([a-z]+)',msg.get('Subject') or '')
         if _m and _m.group(1)[:1] in HOLD:
