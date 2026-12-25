@@ -204,13 +204,15 @@
   {
    "id": "34-story-7",
    "name": "Abbiocco",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-25T14:00:00+00:00",
    "kind": "story",
    "files": [
     "social/media/34/story-7.mp4"
    ],
-   "caption": ""
+   "caption": "",
+   "posted_id": "18238006324334910",
+   "posted_at": "2026-12-25T14:26:50+00:00"
   },
   {
    "id": "34-story-8",
