@@ -332,13 +332,15 @@
   {
    "id": "34-post-5",
    "name": "One breath",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-25T10:00:00+00:00",
    "kind": "post",
    "files": [
     "social/media/34/post-5.jpg"
    ],
-   "caption": "\"The ability to take a breath when you don't want to is your act of agency.\" Anthony Abbagnano\n\nAn old remark lands in the old place, and you feel yourself sliding into your part. Anthony's answer is one breath, taken on purpose.\n\nBefore you answer the question across the table: one breath. Then see what happens.\n\nHappy Christmas, from all of us on the hill."
+   "caption": "\"The ability to take a breath when you don't want to is your act of agency.\" Anthony Abbagnano\n\nAn old remark lands in the old place, and you feel yourself sliding into your part. Anthony's answer is one breath, taken on purpose.\n\nBefore you answer the question across the table: one breath. Then see what happens.\n\nHappy Christmas, from all of us on the hill.",
+   "posted_id": "18104996330388136",
+   "posted_at": "2026-12-25T10:30:53+00:00"
   },
   {
    "id": "34-post-6",
