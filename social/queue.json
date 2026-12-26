@@ -347,7 +347,7 @@
   {
    "id": "34-post-6",
    "name": "Nine questions",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-26T11:30:00+00:00",
    "kind": "post",
    "files": [
@@ -356,7 +356,9 @@
     "social/media/34/post-6-3.jpg",
     "social/media/34/post-6-4.jpg"
    ],
-   "caption": "Photographs tell you about the light. They tell you nothing about whether your group can sit in one room together, or what happens to your money if you have to cancel in March.\n\nNine questions worth asking every retreat venue, including this one. Worth saving for when you start looking.\n\nThe full guide: link in bio."
+   "caption": "Photographs tell you about the light. They tell you nothing about whether your group can sit in one room together, or what happens to your money if you have to cancel in March.\n\nNine questions worth asking every retreat venue, including this one. Worth saving for when you start looking.\n\nThe full guide: link in bio.",
+   "posted_id": "17998246113110976",
+   "posted_at": "2026-12-26T11:43:40+00:00"
   }
  ]
 }
