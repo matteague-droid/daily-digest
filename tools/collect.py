@@ -33,6 +33,8 @@ for box in ['INBOX','Junk']:
                     d=json.dumps({'ev':'published','r':m.group(1),'i':m.group(2),'at':datetime.datetime.utcnow().isoformat()+'Z'})
                     urllib.request.urlopen('https://docs.google.com/forms/d/e/1FAIpQLSehSYrUfZs00ScVxMLh3NGmGUBga5aIpU2v3jEb4l_lLgbuvQ/formResponse',urllib.parse.urlencode({'entry.45350057':d}).encode(),timeout=15)
                 except Exception as e: print('readlog note failed',e)
+            elif re.fullmatch(r'q-([mb])\.html',fn):  # Saved quotes page, already locked (Matt, 26 Dec 2026)
+                os.makedirs('q',exist_ok=True); open('q/'+fn[2]+'.html','wb').write(body)
             elif re.fullmatch(r'[\w.-]+\.enc',fn):
                 os.makedirs('outbox',exist_ok=True); open('outbox/'+fn,'wb').write(body)
         M.store(num,'+FLAGS','\\Deleted'); got+=1
