@@ -256,13 +256,15 @@
   {
    "id": "34-story-11",
    "name": "A room to themselves",
-   "status": "posting",
+   "status": "posted",
    "at": "2026-12-27T17:00:00+00:00",
    "kind": "story",
    "files": [
     "social/media/34/story-11.mp4"
    ],
-   "caption": ""
+   "caption": "",
+   "posted_id": "18115110752224587",
+   "posted_at": "2026-12-27T17:11:51+00:00"
   },
   {
    "id": "34-story-12",
