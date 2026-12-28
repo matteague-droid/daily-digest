@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # the newest state, not the state when this run was queued: stops a second send
       - name: Collect parcels from iCloud
         id: c
         run: python3 tools/collect.py
@@ -22,13 +24,26 @@ jobs:
       - name: Publish pages
         if: steps.c.outputs.parcels != '0'
         run: |
-          git config user.name "digest-bot"
-          git config user.email "digest-bot@users.noreply.github.com"
-          mkdir -p j d q && git add -A m l b j d q outbox
-          git diff --cached --quiet || (git commit -m "Publish collected issues" && git push)
-          sleep 90
-      - name: Send waiting messages
+          mkdir -p m l b j d q
+          bash tools/save.sh "Publish collected issues" m l b j d q outbox
+      - name: Delete the saved parcels from iCloud
         if: steps.c.outputs.parcels != '0'
+        continue-on-error: true  # the next run deletes them without sending again
+        run: python3 tools/collect.py --clear
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+      - name: Wait for the pages to go live
+        if: steps.c.outputs.parcels != '0'
+        run: sleep 90
+      - name: Look for waiting messages
+        id: w
+        run: |
+          python3 tools/send.py --claim
+          bash tools/save.sh "Sending" outbox
+          echo "waiting=$(ls outbox/*.json.enc 2>/dev/null | wc -l)" >> "$GITHUB_OUTPUT"
+      - name: Send waiting messages
+        if: steps.w.outputs.waiting != '0'
         run: python3 tools/send.py
         env:
           DIGEST_KEY: ${{ secrets.DIGEST_KEY }}
@@ -37,7 +52,5 @@ jobs:
           SMTP_FROM: ${{ secrets.SMTP_FROM }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
       - name: Clear the outbox
-        if: always() && steps.c.outputs.parcels != '0'
-        run: |
-          git add -A outbox
-          git diff --cached --quiet || (git commit -m "Sent" && git push)
+        if: always() && steps.w.outputs.waiting > 0
+        run: bash tools/save.sh "Sent" outbox
